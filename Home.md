@@ -38,7 +38,7 @@ When every individual receives their fair share of a product sale; there isn’t
 
 * [Currency](#iv-currency)
     * [Bitsupra SPA](#spa)
-    * [Bsupra Special Token](#bsupra-special-token)
+    * [Bsupra Token](#bsupra-token)
 
 * [Dividends](#v-dividends)
 
@@ -270,7 +270,7 @@ sDiamond - Supra – sGold – sSilver - sBronze - sIron.
  
 This will avoid future misunderstoods with decimals names and will allow the players in the different levels to have an easy visualization of their balance.
 
-### Bsupra Special Token
+### Bsupra Token
 
 Bsupra is a special token rewarded in the initial crowd-sale at the start of the project, it's divisible, tradable but only 50,000.00 units will ever be created at the end of crowd-sale via an auction distributing the Bsupra's according to  the SPA percent amount owned by the user.
 
