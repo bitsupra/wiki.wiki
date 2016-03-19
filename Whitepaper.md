@@ -32,7 +32,6 @@ When every individual receives their fair share of a product sale; there isn’t
     * [Creation](#creation)
     * [Concensus](#network-consensus)
     * [Bitsupra Lotto](#bitsupra-lotto)
-    * [Second product](#)
 
 * [Raffles](#iii-raffles)
 
