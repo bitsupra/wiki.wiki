@@ -26,27 +26,29 @@ When every individual receives their fair share of a product sale; there isn’t
 
 * [Protocol](#i-protocol)
 
-* [Accounts](#i-accounts)
+* [Accounts](#ii-accounts)
 
-* [Multi-level system](#ii-multi-level-system)
+* [Multi-level system](#iii-multi-level-system)
     * [Creation](#creation)
     * [Concensus](#network-consensus)
-    * [Bitsupra Lotto](#bitsupra-lotto)
+    * [Second Product](#second-product)
 
-* [Raffles](#iii-raffles)
 
-* [Currency](#iv-currency)
+* [Bitsupra Lotto](#iv-bitsupra-lotto)
+    * [Raffles](#raffles)
+
+* [Currency](#v-currency)
     * [Bitsupra SPA](#spa)
     * [Bsupra Token](#bsupra-token)
 
-* [Dividends](#v-dividends)
+* [Dividends](#vi-dividends)
 
 * [Conclusion](#vii-conclusion)
 
 
 
 
-### I. Protocol
+###I. Protocol
 
 
 The technology used by Bitsupra works with the Counter-Party protocol: a decentralized currency running on top of bitcoin block-chain and getting the benefits from the most secure decentralized block-chain to this date.
@@ -56,7 +58,7 @@ Counterparty works by storing extra data in regular Bitcoin transactions, which 
 The protocol of bitsupra aims to make a better environment for network marketing, to digitalize the way how the multi-level businesses work.
 
 
-### I. Accounts
+###II. Accounts
 
 A user id/account without taking any personal details is very important to keep the privacy of users and maintaining the anonimity whitin the network.
 
@@ -70,7 +72,7 @@ contains a unique address, the balance and all the user info inside the multi-le
 This data is written on the block-chain and it's visible inside the client once it's been confirmed by the nodes.
 
  
-### II. Multi-level system
+###III. Multi-level system
 
 
 The multi-level system is the main core feature of Bitsupra, it aims to perfectly adapt this industry into the block-chain and join the future oriented successful platforms and/or companies.
@@ -114,7 +116,7 @@ Method number 2: Each user will be able to accelerate the growing of their own t
 *Once the user has completed the first 3 levels of his network, he starts participating on the “Supra Leader Raffle”, a big raffle offering attractive prizes for those dedicated to the network.
 
 
-###Creation
+####Creation
 
 Bitsupra allows any group of users to become founders of a network and create their own product, the requirements to make a new network are the next:
 
@@ -125,21 +127,33 @@ Bitsupra allows any group of users to become founders of a network and create th
 
 When the requirement's has been met, the network will start with every member of this group being set on first-line positions and the network will grow from them.
 
-###Network Consensus
+####Network Consensus
 
 There can be many scenarios on specific multi-level networks when there's the need of not an authority but a group of users taking the responsability and direction of their product inside the network; usually in networks who produce and deliver physical products as the regular user may want to avoid doing operational actions.
 This consensus group will commonly be the founders but, as sometimes this might not happen and to avoid monopolistic actions, every user can take part of the network consensus if they meet the next requirements:
 
 * The size of their team must be in the top 20%
 * Owning the current joining fee in Bsupra * 3, 
+* Custom rules inside a specific network
 
 Advantanges and rules of Concensus team
 
-*The team users receives special ticket/fees profit from the network
-*The team can make a voting poll to expel a team member who is not contributing 
+* The team users receives special ticket/fees profit from the network 
+* The team can make a voting poll to expel a team member who is not contributing 
+* They create the path from decentralized company network
+
+####Second Product
+
+The second product released by Bitsupra is a physically deliverable good produced, operated and distributed by its specific network inside Bitsupra platform, the consensus team on this network will be made by Bitsupra team members and any Bitsupra user willing to join the operations division of this network.
+
+Once the network has been built, every user paying the ticket fee and submitting their postal mailing details will receive the network product, the payment should be made before product shipping. The fee's and profit are accordingly distributed among users using the same rules as BitSupra lotto network.
+
+This network will be started in a period of 6-8 weeks after Bitsupra platform and lotto release.
+After the second product launch, we think the network will be strong enough and the **new network creation process** will be enabled to every user, with this, every one will have the opportunity to make his own and different decentralized marketing network.
 
 
-###Bitsupra Lotto
+
+###IV. Bitsupra Lotto
 
 The first multi level product of Bitsupra platform is the Supra Raffles also known as Supra Lotto.
 Every user has the ability to enter into the multi-level just by sending the minimum
@@ -163,7 +177,7 @@ The user needs to participate in at least one raffle per week (100 SPA) to conti
 
 
  
-**Raffles**
+####Raffles
 
 The raffles as the product of Bit supra; is the fun way to play, invest and getting dividends inside the last-technology environment.
  
@@ -217,13 +231,14 @@ The Supra leader raffle will take 5 SPA  or 6% raffle money (in other tickets) o
 
 This raffle is between the last 3 users who have completed the 100 user invitational goal.
 
+
  
  
-### IV. Currency
+###V. Currency
  
 Every decentralized block-chain system works with a base currency which it serves as a reward for securing the network and verifying transactions, this currency is the needed measure to perform every operation inside the network and avoiding highly levels of spam.
 
-### SPA
+####SPA
  
 The base currency inside BitSupra is the “SPA”: Ticket Symbol “SPA” and found as "BITSUPRA" asset on the counter-party network, SPA works as the fuel of the network, it’s needed in almost in every aspect of the system as the next list shows:
 
@@ -269,7 +284,7 @@ sDiamond - Supra – sGold – sSilver - sBronze - sIron.
  
 This will avoid future misunderstoods with decimals names and will allow the players in the different levels to have an easy visualization of their balance.
 
-### Bsupra Token
+#### Bsupra Token
 
 Bsupra is a special token rewarded in the initial crowd-sale at the start of the project, it's divisible, tradable but only 50,000.00 units will ever be created at the end of crowd-sale via an auction distributing the Bsupra's according to  the SPA percent amount owned by the user.
 
@@ -284,7 +299,7 @@ Bsupra tokens works as Top Seeds in every multi-level marketing network hosted o
 All the transactions using Bsupra deducts a small Fee going towards node operators.
 
 
-### V. Dividends
+###VI. Dividends
 
 Bit Supra goal in the profitability section is to make investors from the regular user.
 
@@ -305,6 +320,6 @@ When a user fully completes the filling of 62 possitions inside its network, in 
  
  
  
-### VI. Conclusion
+###VII. Conclusion
 
 The Bitsupra protocol was conceived to bring the business of network marketing into a total new level where the user takes advantage of block-chain security, increased profit due to decentralization, and easily access to their investment status via any desktop or mobile device, our protocol wanted to make real and easy the goals every network marketing user can imagine, we believe the traditional advertising and marketing of products is a waste of money and resources, when a product is inside a marketing network, every user will profit from the product they are using and recommending but contrary to traditional marketing networks where they use a centralized and private hierarchy to administrate the real dividends of the product; BitSupra will offer total transparency and real democracy,  the positions will be constantly changing and any individual will have the same opportunities to occupy any position. Bitsupra goes beyond and it opens the protocol to host future customized marketing networks 
