@@ -53,9 +53,13 @@ When every individual receives their fair share of a product sale; there isn’t
 
 The technology used by Bitsupra works with the Counter-Party protocol: a decentralized currency running on top of bitcoin block-chain and getting the benefits from the most secure decentralized block-chain to this date.
 
-Counterparty works by storing extra data in regular Bitcoin transactions, which makes every Counterparty transaction a Bitcoin transaction, albeit a very small one. When Counterparty transactions are broadcast to the Bitcoin network they are verified by Bitcoin miners and saved in the Bitcoin blockchain to make a secure, verifiable record.
+Counterparty works by storing extra data in regular Bitcoin transactions, which makes every Counterparty transaction a Bitcoin transaction, albeit a very small one. When Counterparty transactions are broadcast to the Bitcoin network they are verified by Bitcoin miners and saved in the Bitcoin blockchain to make a secure, verifiable record. The next graphic shows how the protocol works:
+
+![](http://i.imgur.com/xRK6fw0.png)
 
 The protocol of bitsupra aims to make a better environment for network marketing, to digitalize the way how the multi-level businesses work.
+
+
 
 
 ###II. Accounts
@@ -73,6 +77,8 @@ This data is written on the block-chain and it's visible inside the client once 
 
  
 ###III. Multi-level system
+
+![](http://i.imgur.com/9K7CUYJ.png)
 
 
 The multi-level system is the main core feature of Bitsupra, it aims to perfectly adapt this industry into the block-chain and join the future oriented successful platforms and/or companies.
@@ -125,7 +131,9 @@ Bitsupra allows any group of users to become founders of a network and create th
 * Set the parameters of payments, fee's, schedule and description of their network. 
 * Having a great idea
 
-When the requirement's has been met, the network will start with every member of this group being set on first-line positions and the network will grow from them.
+When the requirement's has been met, the network will start with every member of this group being set on first-line positions and the network will grow from them as it's illustrated next:
+
+![](http://i.imgur.com/PpMSDio.png)
 
 ####Network Consensus
 
@@ -158,6 +166,8 @@ After the second product launch, we think the network will be strong enough and 
 The first multi level product of Bitsupra platform is the Supra Raffles also known as Supra Lotto.
 Every user has the ability to enter into the multi-level just by sending the minimum
 fee which it's 100 units of SPA (Supra) currency.
+
+![](http://i.imgur.com/ceKm7UW.png)
  
 The fee is used according to this list:
 75% to the raffle system, using it to pay winners.
@@ -255,6 +265,8 @@ The proof of stake works with the native currency SPA to reward each user runnin
 **Dividends**
 
 All the current and future multi-level assets will be paid on SPA.
+
+![](http://i.imgur.com/oTyXaE7.png)
 
 
 The user owning SPAs automatically becomes part of the network and takes benefit.
