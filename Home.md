@@ -39,7 +39,7 @@ When every individual receives their fair share of a product sale; there isn’t
 
 * [Currency](#v-currency)
     * [Bitsupra SPA](#spa)
-    * [Bsupra Token](#bsupra-token)
+    * [BitSPA Token](#bitspa-token)
 
 * [Dividends](#vi-dividends)
 
@@ -127,7 +127,7 @@ Method number 2: Each user will be able to accelerate the growing of their own t
 Bitsupra allows any group of users to become founders of a network and create their own product, the requirements to make a new network are the next:
 
 * A group of at least 5 users/accounts
-* Each account must own at least 0.5 Bsupra Token or the current **variable rate** at that moment, for bigger groups: they only need to complete this amount among all
+* Each account must own at least 0.5 BitSPA Token or the current **variable rate** at that moment, for bigger groups: they only need to complete this amount among all
 * Set the parameters of payments, fee's, schedule and description of their network. 
 * Having a great idea
 
@@ -141,7 +141,7 @@ There can be many scenarios on specific multi-level networks when there's the ne
 This consensus group will commonly be the founders but, as sometimes this might not happen and to avoid monopolistic actions, every user can take part of the network consensus if they meet the next requirements:
 
 * The size of their team must be in the top 20%
-* Owning the current joining fee in Bsupra * 3, 
+* Owning the current joining fee in BitSPA * 3, 
 * Custom rules inside a specific network
 
 Advantanges and rules of Concensus team
@@ -296,11 +296,11 @@ sDiamond - Supra – sGold – sSilver - sBronze - sIron.
  
 This will avoid future misunderstoods with decimals names and will allow the players in the different levels to have an easy visualization of their balance.
 
-#### Bsupra Token
+#### BitSPA Token
 
-Bsupra is a special token rewarded in the initial crowd-sale at the start of the project, it's divisible, tradable but only 50,000.00 units will ever be created at the end of crowd-sale via an auction distributing the Bsupra's according to  the SPA percent amount owned by the user.
+BitSPA is a special token rewarded in the initial crowd-sale at the start of the project, it's divisible, tradable but only 50,000.00 units will ever be created at the end of crowd-sale via an auction distributing the BitSPA according to  the SPA percent amount owned by the user.
 
-Bsupra tokens works as Top Seeds in every multi-level marketing network hosted on Bitsupra platform, they are needed for the actions described below:
+BitSPA tokens works as Top Seeds in every multi-level marketing network hosted on Bitsupra platform, they are needed for the actions described below:
 
 * To start a new network (product) inside Bitsupra platform.
 * For being on the first level of a network, this means; without having any user above you discounting the normal Fee from you.
@@ -308,7 +308,7 @@ Bsupra tokens works as Top Seeds in every multi-level marketing network hosted o
 * Spending them to get additional users into your team in a network.
 
 
-All the transactions using Bsupra deducts a small Fee going towards node operators.
+All the transactions using BitSPA deducts a small Fee going towards node operators.
 
 
 ###VI. Dividends
