@@ -4,17 +4,17 @@
 
 ### Introduction
 
-The development and launch of [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin) since 2009 to this date has made clear one thing; the Bitcoin protocol and block-chain technology can be adapted to almost every kind of environment which in most cases they get a huge improvement. From digital assets to autonomous organizations, this technology always improve the stability, security and profitability on each scenario. But the success not only comes from the App or the contracts built on the top of the block-chain because the benefit is mutual as a win-win strategy, the Bitcoin block-chain technology needs a completely new ecosystem to be build around it, history has proven this technology can’t work or be adapted easily to current services and they need a completely redesign to use it, most services have just become obsolete compared with the block-chain technology and the Bitcoin protocol. BitSupra wants to be a pioneer in adapting the block-chain a huge social and financial market; the multi-level industry, on which the benefit of being decentralized will hugely benefit the end-user. This industry is among the ones who can outstanding benefits from this technology, as it cannot be shut down by any group or government, the hierarchical organization of its participants will be autonomous and no person could have control of it making a truly multi-level service while it avoids most problems this industry gets everyday via centralized organizations. BitSupra project has the vision of improving the crypto-currency market, this means the spreading and adoption of this technology will always be a BitSupra goal.
+The development and launch of [Bitcoin](https://en.wikipedia.org/wiki/Bitcoin) since 2009 to this date has made clear one scenario; the Bitcoin protocol and block-chain technology can be adapted to almost every kind of environment where in most cases they help giving a big improving. From digital assets to autonomous organizations, this technology always improve the stability, security and profitability on each scenario. The success not only comes from the App or the contracts built on the top of the block-chain, the benefit is mutual working as a win-win strategy, the Bitcoin block-chain technology needs a completely new ecosystem to be built around it, history has proven this technology can’t work or be adapted easily to current services and they need a completely redesign to use it, most services have just become obsolete compared with the block-chain technology and the Bitcoin protocol. BitSupra wants to be a pioneer in adapting the block-chain into a huge social and financial market; the multi-level industry, where the benefit of being decentralized will hugely benefit the end-user. This industry is among the ones who can receive outstanding benefits from this technology, as it cannot be shut down by any group or government, the hierarchical organization of its participants will be autonomous and no person could have control of it making a truly multi-level service while it avoids many problems this industry gets everyday via centralized organizations. BitSupra project has the vision of improving the crypto-currency market, this means the spreading and adoption of this technology will always be a BitSupra goal.
 
-Bitsupra wants to portrait itself as the gate for every product to be sold within a network where the consumers will receive profit for every product they are helping to sell, this is the first step into decentralizing traditional companies, eliminating the large profit percent going to the central organism and the scenario where the consumer can’t get really involved with the structure behind a product itself even when he is a big fan of it.
+Bitsupra wants to portrait itself as the gate for every product to be sold within a network where the consumers will receive profit for every product or service they help to sell or promote, this is the first step into decentralizing traditional companies, eliminating the large profit percent going to the central organism and the scenario where the consumer can’t get really involved with the structure behind a product itself even when he is a big fan of it.
 
-We think the only way to make better products is when all the people get involved with it, Bitsupra is taking users and consumers of products to be part of the whole process behind it, starting with the fact they receive a share of the profit of each product they help to sell, how can a product be better by that way? Here’s a few answers:
+We think the only way to make better products is when all people get involved with it, Bitsupra is getting users and consumers of products to be part of the whole process behind it, starting with the fact they receive a share of profit from each product they help to sell, how can a product be better by that way? Here are a few answers:
 Bitsupra is offering a future world full of products inside decentralized networks, all people will become sellers and promoters of those products.
-Just as every day we can see when someone buys a good product which surpass his expectations, he recommends that product within his social circle in the daily chat, the same will happen in the decentralized network marketing world but with the benefit they will be paid for doing it thus making people to care more about details and fomenting true innovation not only competition because no one promotes a bad product to friends or family.
+Just as every day we can see when someone buys a good product which surpass his expectations, he recommends that product within his social circle in the daily chat, the same will happen in the decentralized network marketing world but with the benefit that they will be paid for doing it thus making people to care more about details and fomenting true innovation not only competition because no one promotes a bad product to friends or family.
 
 Consumers are not professionals.
 
-When every individual receives their fair share of a product sale; there isn’t the need of dedicated professionals to sell the product, the network will save big amounts of money used to pay the said professionals or advertisement/promotion and will offer a lower price on the final product without talking about the disadvantages professional sellers made like offering misleading or false advertisement to sell their product, with this; Bitsupra wants to offer a more fairly and efficient market built by the same people who consume the products.
+When every individual receives their fair share of a product sale; there isn’t the need of dedicated professionals to sell the product, the network will save big amounts of money used to pay the mentioned professionals or advertisement/promotion and will offer a lower price on the final product without talking about the disadvantages professional sellers have like offering misleading or false advertisement to sell their product. With this, Bitsupra wants to offer a more fairly and efficient market built by the same people who consume the products.
 
 
 
@@ -246,17 +246,17 @@ This raffle is between the last 3 users who have completed the 100 user invitati
  
 ###V. Currency
  
-Every decentralized block-chain system works with a base currency which it serves as a reward for securing the network and verifying transactions, this currency is the needed measure to perform every operation inside the network and avoiding highly levels of spam.
+Every decentralized block-chain system works with a base currency which also works as a reward for securing the network and verifying transactions, this currency is the needed measure to perform every operation inside the network and avoiding highly levels of network spam.
 
 ####SPA
  
-The base currency inside BitSupra is the “SPA”: Ticket Symbol “SPA” and found as "BITSUPRA" asset on the counter-party network, SPA works as the fuel of the network, it’s needed in almost in every aspect of the system as the next list shows:
+The base currency inside BitSupra is the “SPA”: Ticket Symbol “SPA” and found as "BITSUPRA" asset on the counter-party network, SPA works as the fuel of the network, it’s needed in almost every aspect of the system as the next list shows:
 
 **Networks Fee’s**
-Every transaction and ticket purchase comes with a small fee which goes toward the users running the full client.
+Every transaction and ticket purchase comes with a small fee going toward the users running the full client or a node.
 
 **Raffles**
-Current and future raffles can only use SPA as the base currency for raffle ticket purchases and rewards.
+Current and future raffles can only use SPA as base currency for raffle ticket purchases and rewards.
 
 **Proof of stake**
 
@@ -270,7 +270,7 @@ All the current and future multi-level assets will be paid on SPA.
 
 
 The user owning SPAs automatically becomes part of the network and takes benefit.
-Noting the future widespread of the platform taking place, we have set the names for the decimal units of the SPA, the client and applications will optionally convert its name according to the table below if your balance is suitable for it.
+Looking into the future widespread of Bitsupra taking place, we have set the names for the decimal units of SPA, the client and applications will optional convert its name according to the table below if your balance is suitable for it.
 
 sDiamond  
 1000 Supra  
@@ -298,7 +298,7 @@ This will avoid future misunderstoods with decimals names and will allow the pla
 
 #### BitSPA Token
 
-BitSPA is a special token rewarded in the initial crowd-sale at the start of the project, it's divisible, tradable but only 50,000.00 units will ever be created at the end of crowd-sale via an auction distributing the BitSPA according to  the SPA percent amount owned by the user.
+BitSPA is a special token rewarded in the initial crowd-sale at project start, it's divisible and tradable but only 50,000.00 units will ever be created at the end of crowd-sale, an auction distributed the BitSPA according to the SPA percent amount owned by the users.
 
 BitSPA tokens work as Top Seeds in every multi-level marketing network hosted on Bitsupra platform, they are needed for the actions described below:
 
