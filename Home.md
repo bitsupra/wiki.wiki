@@ -300,15 +300,15 @@ This will avoid future misunderstoods with decimals names and will allow the pla
 
 BitSPA is a special token rewarded in the initial crowd-sale at the start of the project, it's divisible, tradable but only 50,000.00 units will ever be created at the end of crowd-sale via an auction distributing the BitSPA according to  the SPA percent amount owned by the user.
 
-BitSPA tokens works as Top Seeds in every multi-level marketing network hosted on Bitsupra platform, they are needed for the actions described below:
+BitSPA tokens work as Top Seeds in every multi-level marketing network hosted on Bitsupra platform, they are needed for the actions described below:
 
 * To start a new network (product) inside Bitsupra platform.
 * For being on the first level of a network, this means; without having any user above you discounting the normal Fee from you.
 * To be inside the consensus group in a network and have decision-making rights at it.
-* Spending them to get additional users into your team in a network.
+* Spending them to get additional users into the team of your network.
 
 
-All the transactions using BitSPA deducts a small Fee going towards node operators.
+All transactions using BitSPA deducts a small Fee going towards node operators.
 
 
 ###VI. Dividends
