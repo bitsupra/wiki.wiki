@@ -53,7 +53,7 @@ When every individual receives their fair share of a product sale; there isn’t
 
 The technology used by Bitsupra works with the Counter-Party protocol: a decentralized currency running on top of bitcoin block-chain and getting the benefits from the most secure decentralized block-chain to this date.
 
-Counterparty works by storing extra data in regular Bitcoin transactions, which makes every Counterparty transaction a Bitcoin transaction, albeit a very small one. When Counterparty transactions are broadcast to the Bitcoin network they are verified by Bitcoin miners and saved in the Bitcoin blockchain to make a secure, verifiable record. The next graphic shows how the protocol works:
+Counterparty works by storing extra data in regular Bitcoin transactions, which makes every Counterparty transaction a Bitcoin transaction, albeit a very small one. When Counterparty transactions are broadcasted to Bitcoin network they are verified by Bitcoin miners and saved in the Bitcoin blockchain to make a secure, verifiable record. The next graphic shows how the protocol works:
 
 ![](http://i.imgur.com/xRK6fw0.png)
 
@@ -64,16 +64,16 @@ The protocol of bitsupra aims to make a better environment for network marketing
 
 ###II. Accounts
 
-A user id/account without taking any personal details is very important to keep the privacy of users and maintaining the anonimity whitin the network.
+A user id/account without taking any personal details is very important to keep the privacy of users and maintaining the anonymity within the network.
 
 Bit supra uses an accounts system to complete each operation, each account 
-contains a unique address, the balance and all the user info inside the multi-level system as the list below shows:  
+contains a unique address, the balance and all user info inside the multi-level system as the list below shows:  
 * The joining date into the system  
 * The products where it is active and dates of execution of them, in this first case, the product will be Supra Raffles  
 * The sum of dividends (in the case they are) coming to that account.  
 * The position of the account inside the multi-level system to determine the dividends and shares proportion.
 
-This data is written on the block-chain and it's visible inside the client once it's been confirmed by the nodes.
+This data is written on the block-chain and it's visible inside the client once it's been confirmed by nodes.
 
  
 ###III. Multi-level system
@@ -81,9 +81,9 @@ This data is written on the block-chain and it's visible inside the client once 
 ![](http://i.imgur.com/9K7CUYJ.png)
 
 
-The multi-level system is the main core feature of Bitsupra, it aims to perfectly adapt this industry into the block-chain and join the future oriented successful platforms and/or companies.
+The multi-level system is the core feature of Bitsupra, it aims to perfectly adapt this industry into the block-chain and join together future oriented platforms and/or companies.
 
-The platform is going to be released along with its first product: the BitSupra Lotto, a fun multi-level decentralized lotto and raffle network, on a third stage it will launch the  network of its second product, a unique physical goods product made by BitSupra team and network volunteers, at this point any user group will be available to start their own network.
+The platform is going to be released along with its first product: the BitSupra Lotto, a fun multi-level decentralized lotto and raffle network, on a third stage it will launch the network of its second product, a unique physical good product made by BitSupra team and network volunteers, at this point any user group will be available to start their own network and create their own products.
 
 The network on BitSupra is explained below:
 
