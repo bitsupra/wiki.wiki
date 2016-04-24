@@ -90,7 +90,7 @@ The network on BitSupra is explained below:
  
 “Team” is the group of users in your network.
 
-The growing pattern per level is max 5 users below a user.
+The growing pattern per level is max 5 users below each user.
 
 The maximum levels below from wich a user takes a fee are 5, this is a 3905 max user team if it’s completed as the next graphic shows:
 
